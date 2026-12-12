@@ -23,7 +23,7 @@ const PAGES = [
     desc: "O Dr. Arthur acompanha homens e mulheres que buscam emagrecimento, tratamento para a menopausa, melhora da libido e mais disposição, com protocolos definidos de acordo com cada caso.",
     favicon: "favicon.png",
     fonts: FONTS,
-    cssVersion: 2,
+    cssVersion: 3,
     // A copy só prevê formulário no bloco final; o topo fica com texto, botão e foto.
     heroForm: false,
     logo: { src: "logo-branca.png", w: 640, h: 314 },
@@ -42,7 +42,7 @@ const PAGES = [
       sub: "O Dr. Arthur acompanha homens e mulheres que buscam emagrecimento, tratamento para a menopausa, melhora da libido e mais disposição, com protocolos definidos de acordo com cada caso.",
       // O botão do hero fala em WhatsApp: abre a conversa com a mensagem da copy.
       cta: { label: "Agendar consulta pelo WhatsApp", href: WA_LINK, external: true },
-      photo: { src: "arthur-rocha.webp", alt: "Dr. Arthur sentado na bancada do consultório, de braços cruzados e sorrindo", w: 760, h: 995 },
+      photo: { src: "arthur-recepcao.webp", alt: "Dr. Arthur na recepção da Clínica Supreme", w: 800, h: 1102 },
     },
     form: {
       title: "Agende sua consulta",
@@ -76,7 +76,7 @@ const PAGES = [
         label: "Dr. Arthur",
         h2: "O protocolo começa pela avaliação de quem está na consulta",
         text: "O Dr. Arthur desenvolve protocolos voltados ao equilíbrio do corpo, mente e estética, considerando o objetivo principal de cada paciente antes de definir a condução do tratamento. O acompanhamento é individualizado e pode ser ajustado conforme a evolução observada ao longo das consultas.",
-        photo: { src: "arthur-recepcao.webp", alt: "Dr. Arthur na recepção da Clínica Supreme", w: 800, h: 1102 },
+        photo: { src: "arthur-rocha.webp", alt: "Dr. Arthur sentado na bancada do consultório, de braços cruzados e sorrindo", w: 760, h: 995 },
         items: [
           { icon: "clipboard", t: "Um plano definido para cada caso", d: "A conduta parte da avaliação individual e do objetivo que levou o paciente ao consultório." },
           { icon: "refresh", t: "Acompanhamento ao longo do tratamento", d: "O protocolo pode ser revisto conforme a resposta do paciente e as necessidades identificadas durante o acompanhamento." },
@@ -135,7 +135,7 @@ writeFileSync(
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="${FONTS}" rel="stylesheet">
-<link rel="stylesheet" href="assets/v2.css?v=2">
+<link rel="stylesheet" href="assets/v2.css?v=3">
 <style>
 .hub{min-height:100svh;display:flex;flex-direction:column;justify-content:center;background:var(--deep);color:#fff}
 .hub img{height:64px;width:auto}

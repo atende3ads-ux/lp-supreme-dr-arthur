@@ -21,7 +21,6 @@ A página tem `noindex, nofollow` e não aparece em buscadores.
 ## Pendências antes de ir ao ar
 
 - Três depoimentos autorizados de pacientes, com nome ou iniciais (marcados em amarelo).
-- Confirmar o número de WhatsApp: na copy está +55 62 9132-7640, sem o nono dígito.
 - Confirmar a foto do Dr. Arthur para o topo (a copy pede "foto do Dr. Arthur"; usamos as do material da clínica) e a autorização de uso.
 - CRM e RQE do médico e demais informações legais, se a clínica quiser exibir (não vieram na copy).
 - Ligar o formulário a um destino real; hoje ele só abre o WhatsApp.

@@ -272,24 +272,26 @@ h3 { font-weight: 600; }
 .form-title { font-family: var(--font-display); font-weight: 400; font-size: 1.625rem; }
 .formsec-dark .final-card { background: linear-gradient(120deg, var(--tone), var(--white) 62%); }
 
-/* Hero: fundo escuro, texto à esquerda, foto do médico ao centro e formulário à direita */
+/* Hero: fundo escuro, texto à esquerda e foto do médico à direita (formulário só no bloco final) */
 .hero { background: var(--deep); }
-.hero::before { background: radial-gradient(50% 90% at 52% 60%, rgba(201, 162, 74, 0.2), transparent 70%); }
-.hero-copy { max-width: 450px; }
-.hero h1 { font-size: clamp(2rem, 1.2rem + 2.2vw, 2.875rem); line-height: 1.12; }
+.hero::before { background: radial-gradient(45% 90% at 74% 60%, rgba(201, 162, 74, 0.22), transparent 70%); }
+.hero-grid { grid-template-columns: minmax(0, 1fr); min-height: 660px; }
+.hero-copy { max-width: 560px; }
+.hero h1 { font-size: clamp(2rem, 1.1rem + 2.6vw, 3.25rem); line-height: 1.1; }
 .hero-copy .lede { color: #e9e2d5; }
 .hero-cta small { color: #cfc5b3; }
 .kicker { color: var(--accent); }
-.hero-photo { left: calc(50% - 200px); bottom: 0; top: 0; width: auto; transform: none; filter: none; -webkit-mask-image: linear-gradient(90deg, transparent, #000 24%, #000 72%, transparent); mask-image: linear-gradient(90deg, transparent, #000 24%, #000 72%, transparent); }
+.hero-photo { left: auto; right: max(0px, calc(50% - 640px)); bottom: 0; top: 0; width: auto; transform: none; filter: none; -webkit-mask-image: linear-gradient(90deg, transparent, #000 26%, #000 86%, transparent); mask-image: linear-gradient(90deg, transparent, #000 26%, #000 86%, transparent); }
 .hero-photo img { height: 100%; width: auto; max-width: none; object-fit: cover; }
-.hero-grid { min-height: 640px; }
 
-@media (max-width: 1180px) {
+@media (min-width: 1021px) and (max-width: 1180px) {
+  .hero-photo { display: block; }
+  .hero-copy { max-width: 480px; }
+}
+@media (max-width: 1020px) {
   .hero-photo { display: none; }
   .hero-copy { max-width: 620px; }
   .hero-grid { min-height: 0; }
-}
-@media (max-width: 1020px) {
   .hero-photo-m { display: block; border-radius: var(--radius); overflow: hidden; aspect-ratio: 4 / 3.6; max-width: 520px; width: 100%; }
   .hero-photo-m img { width: 100%; height: 100%; object-fit: cover; object-position: center 12%; }
 }

@@ -23,7 +23,9 @@ const PAGES = [
     desc: "O Dr. Arthur acompanha homens e mulheres que buscam emagrecimento, tratamento para a menopausa, melhora da libido e mais disposição, com protocolos definidos de acordo com cada caso.",
     favicon: "favicon.png",
     fonts: FONTS,
-    cssVersion: 1,
+    cssVersion: 2,
+    // A copy só prevê formulário no bloco final; o topo fica com texto, botão e foto.
+    heroForm: false,
     logo: { src: "logo-branca.png", w: 640, h: 314 },
     waNumber: WA_NUMBER,
     contact: { label: "+55 62 9132-7640", href: WA_LINK },
@@ -133,7 +135,7 @@ writeFileSync(
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="${FONTS}" rel="stylesheet">
-<link rel="stylesheet" href="assets/v2.css?v=1">
+<link rel="stylesheet" href="assets/v2.css?v=2">
 <style>
 .hub{min-height:100svh;display:flex;flex-direction:column;justify-content:center;background:var(--deep);color:#fff}
 .hub img{height:64px;width:auto}

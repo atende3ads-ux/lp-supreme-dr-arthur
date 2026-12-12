@@ -240,7 +240,7 @@ export function pageV2(p, { esc }) {
         </div>
       </div>
       <div class="hero-photo-m">${img({ ...h.photo, eager: true })}</div>
-      ${form("form-hero")}
+      ${p.heroForm === false ? "" : form("form-hero")}
     </div>
   </section>
 ${sections}

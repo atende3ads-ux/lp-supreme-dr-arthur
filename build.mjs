@@ -23,7 +23,8 @@ const PAGES = [
     desc: "O Dr. Arthur acompanha homens e mulheres que buscam emagrecimento, tratamento para a menopausa, melhora da libido e mais disposição, com protocolos definidos de acordo com cada caso.",
     favicon: "favicon.png",
     fonts: FONTS,
-    cssVersion: 3,
+    cssVersion: 4,
+    waves: true,
     // A copy só prevê formulário no bloco final; o topo fica com texto, botão e foto.
     heroForm: false,
     logo: { src: "logo-branca.png", w: 640, h: 314 },
@@ -37,12 +38,14 @@ const PAGES = [
     hero: {
       label: "Nutrologia em Goiânia",
       icon: "leaf",
-      kicker: "EMAGRECIMENTO • MENOPAUSA • LIBIDO • DISPOSIÇÃO",
+      // Linha "EMAGRECIMENTO • MENOPAUSA • LIBIDO • DISPOSIÇÃO" da copy: vira a faixa de bullets com ícone (layout do Figma).
+      bullets: [["scale", "EMAGRECIMENTO"], ["leaf", "MENOPAUSA"], ["heart", "LIBIDO"], ["bolt", "DISPOSIÇÃO"]],
       h1: "Quando seu corpo começa a responder diferente, vale investigar o que mudou",
       sub: "O Dr. Arthur acompanha homens e mulheres que buscam emagrecimento, tratamento para a menopausa, melhora da libido e mais disposição, com protocolos definidos de acordo com cada caso.",
       // O botão do hero fala em WhatsApp: abre a conversa com a mensagem da copy.
       cta: { label: "Agendar consulta pelo WhatsApp", href: WA_LINK, external: true },
-      photo: { src: "arthur-recepcao.webp", alt: "Dr. Arthur na recepção da Clínica Supreme", w: 800, h: 1102 },
+      // Fundo da primeira dobra exportado do Figma (foto do Dr. Arthur já composta).
+      bg: { alt: "Dr. Arthur de braços cruzados, com a clínica ao fundo" },
     },
     form: {
       title: "Agende sua consulta",
@@ -135,7 +138,7 @@ writeFileSync(
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="${FONTS}" rel="stylesheet">
-<link rel="stylesheet" href="assets/v2.css?v=3">
+<link rel="stylesheet" href="assets/v2.css?v=4">
 <style>
 .hub{min-height:100svh;display:flex;flex-direction:column;justify-content:center;background:var(--deep);color:#fff}
 .hub img{height:64px;width:auto}

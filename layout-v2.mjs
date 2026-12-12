@@ -193,8 +193,21 @@ export function pageV2(p, { esc }) {
   };
 
   // Fundo alternado claro / tonalizado.
+  // Divisória em onda: os cantos de baixo de cada seção já vêm na cor da seção seguinte.
+  const tone = (s, i) => (s.dark ? "deep" : i % 2 ? "tone" : "bg");
+  const wave = (next) => {
+    const shape = '<svg viewBox="0 0 539 74" preserveAspectRatio="none"><path d="M539 0H260.619C221.871 0 183.694 9.29933 149.312 27.1333L111.308 46.8667C76.9256 64.7007 38.7481 74 0 74H539V0Z"/></svg>';
+    return `<div class="wave" style="--next:var(--${next})" aria-hidden="true">${shape}${shape}</div>`;
+  };
   const sections = p.sections
-    .map((s, i) => S[s.type](s, `sec${i % 2 ? " sec-tone" : ""}`))
+    .map((s, i) => {
+      const html = S[s.type](s, `sec${i % 2 ? " sec-tone" : ""}`);
+      if (!p.waves) return html;
+      const nxt = p.sections[i + 1];
+      const next = nxt ? tone(nxt, i + 1) : "deep";
+      if (next === tone(s, i)) return html;
+      return html.replace('<section class="', '<section class="has-wave ').replace(/<\/section>\s*$/, `  ${wave(next)}\n  </section>`);
+    })
     .join("\n");
 
   const h = p.hero;
@@ -225,8 +238,10 @@ export function pageV2(p, { esc }) {
 </header>
 
 <main>
-  <section class="hero">
-    <div class="hero-photo" aria-hidden="true">${img({ ...h.photo, alt: "", eager: true })}</div>
+  <section class="hero${h.bg ? " hero-bg has-wave" : ""}">
+    ${h.bg
+      ? `<div class="hero-art" role="img" aria-label="${esc(h.bg.alt)}"></div>`
+      : `<div class="hero-photo" aria-hidden="true">${img({ ...h.photo, alt: "", eager: true })}</div>`}
     <div class="wrap hero-grid">
       <div class="hero-copy">
         ${pill(h.label, h.icon)}
@@ -239,9 +254,11 @@ export function pageV2(p, { esc }) {
           ${h.note ? `<small>${esc(h.note)}</small>` : ""}
         </div>
       </div>
-      <div class="hero-photo-m">${img({ ...h.photo, eager: true })}</div>
+      ${h.bg ? "" : `<div class="hero-photo-m">${img({ ...h.photo, eager: true })}</div>`}
       ${p.heroForm === false ? "" : form("form-hero")}
     </div>
+    ${h.bullets ? `<ul class="hero-bullets">${h.bullets.map(([icon, t]) => `<li>${ico(icon, "ico ico-sm")}<span>${esc(t)}</span></li>`).join("")}</ul>` : ""}
+    ${h.bg && p.waves ? wave("bg") : ""}
   </section>
 ${sections}
 </main>

@@ -23,7 +23,7 @@ const PAGES = [
     desc: "O Dr. Arthur acompanha homens e mulheres que buscam emagrecimento, tratamento para a menopausa, melhora da libido e mais disposição, com protocolos definidos de acordo com cada caso.",
     favicon: "favicon.png",
     fonts: FONTS,
-    cssVersion: 4,
+    cssVersion: 5,
     waves: true,
     // A copy só prevê formulário no bloco final; o topo fica com texto, botão e foto.
     heroForm: false,
@@ -138,7 +138,7 @@ writeFileSync(
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="${FONTS}" rel="stylesheet">
-<link rel="stylesheet" href="assets/v2.css?v=4">
+<link rel="stylesheet" href="assets/v2.css?v=5">
 <style>
 .hub{min-height:100svh;display:flex;flex-direction:column;justify-content:center;background:var(--deep);color:#fff}
 .hub img{height:64px;width:auto}

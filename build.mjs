@@ -10,8 +10,8 @@ const ROOT = dirname(fileURLToPath(import.meta.url));
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 const FONTS = "https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Poppins:wght@400;500;600&display=swap";
-// WhatsApp da copy: +55 62 9132-7640 (confirmar se o número leva o nono dígito).
-const WA_NUMBER = "556291327640";
+// WhatsApp: a copy trazia +55 62 9132-7640; o nono dígito foi acrescentado a pedido da 3ADS.
+const WA_NUMBER = "5562991327640";
 const WA_TEXT = "Olá! Quero agendar uma consulta com o Dr. Arthur.";
 const WA_LINK = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(WA_TEXT)}`;
 
@@ -28,7 +28,7 @@ const PAGES = [
     heroForm: false,
     logo: { src: "logo-branca.png", w: 640, h: 314 },
     waNumber: WA_NUMBER,
-    contact: { label: "+55 62 9132-7640", href: WA_LINK },
+    contact: { label: "+55 62 99132-7640", href: WA_LINK },
     nav: [
       ["#motivos", "O que mais leva pacientes à consulta"],
       ["#dr-arthur", "Dr. Arthur"],
@@ -103,12 +103,12 @@ const PAGES = [
         label: "Agende sua consulta",
         h2: "Qual dessas questões trouxe você até aqui?",
         text: "Preencha seus dados para solicitar um horário com o Dr. Arthur.",
-        alt: { label: "Ou fale diretamente pelo WhatsApp", number: "+55 62 9132-7640", href: WA_LINK, todo: "número do WhatsApp (na copy está sem o nono dígito)" },
+        alt: { label: "Ou fale diretamente pelo WhatsApp", number: "+55 62 99132-7640", href: WA_LINK },
       },
     ],
     footer: {
       brand: ["Dr. Arthur", "CNPJ 29.196.604/0001-37", "marketing@supremeclinica.com.br"],
-      cols: [[{ title: "WhatsApp", lines: [["+55 62 9132-7640", WA_LINK]] }]],
+      cols: [[{ title: "WhatsApp", lines: [["+55 62 99132-7640", WA_LINK]] }]],
       notice: ["Informação importante", "A indicação de tratamentos depende de consulta e avaliação individual. Resultados e condutas podem variar de acordo com cada paciente."],
       credit: "Protótipo para aprovação. Fotografias da Clínica Supreme.",
     },

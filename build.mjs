@@ -79,7 +79,7 @@ const PAGES = [
         label: "Dr. Arthur",
         h2: "O protocolo começa pela avaliação de quem está na consulta",
         text: "O Dr. Arthur desenvolve protocolos voltados ao equilíbrio do corpo, mente e estética, considerando o objetivo principal de cada paciente antes de definir a condução do tratamento. O acompanhamento é individualizado e pode ser ajustado conforme a evolução observada ao longo das consultas.",
-        photo: { src: "arthur-rocha.webp", alt: "Dr. Arthur sentado na bancada do consultório, de braços cruzados e sorrindo", w: 760, h: 995 },
+        photo: { src: "arthur-retrato.webp", alt: "Retrato em preto e branco do Dr. Arthur sentado, de terno escuro", w: 854, h: 1280 },
         items: [
           { icon: "clipboard", t: "Um plano definido para cada caso", d: "A conduta parte da avaliação individual e do objetivo que levou o paciente ao consultório." },
           { icon: "refresh", t: "Acompanhamento ao longo do tratamento", d: "O protocolo pode ser revisto conforme a resposta do paciente e as necessidades identificadas durante o acompanhamento." },

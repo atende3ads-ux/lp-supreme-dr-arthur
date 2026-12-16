@@ -21,7 +21,7 @@ const I = {
   phone: '<path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/>',
   mobile: '<rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/>',
   mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
-  chat: '<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>',
+  whatsapp: '<path fill="currentColor" stroke="none" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.23-.65.08-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.69.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35M12 21.8c-1.77 0-3.51-.48-5.02-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.77 9.77 0 0 1-1.5-5.21C2.16 6.55 6.57 2.14 12 2.14a9.83 9.83 0 0 1 0 19.66M12 0C5.4 0 .03 5.37.03 11.97c0 2.11.55 4.17 1.6 5.99L0 24l6.19-1.62A11.97 11.97 0 1 0 12 0"/>',
   scale: '<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8.500 9a5 5 0 0 1 7 0M12 9.500l1.500-2"/>',
   leaf: '<path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14"/><path d="M5 19c3-5 6-8 10-10"/>',
   heart: '<path d="M12 20s-7-4.500-7-10a4 4 0 0 1 7-2.500A4 4 0 0 1 19 10c0 5.500-7 10-7 10z"/>',
@@ -156,7 +156,7 @@ export function pageV2(p, { esc }) {
           ${s.photo ? `<div class="final-photo ${s.photo.cls || ""} rv" style="--d:2">${img(s.photo)}</div>` : ""}
           ${
             s.alt
-              ? `<p class="alt rv" style="--d:2"><span>${esc(s.alt.label)}</span><a href="${esc(s.alt.href)}" target="_blank" rel="noopener">${ico("chat", "ico ico-sm")}${esc(s.alt.number)}</a>${todo(s.alt.todo)}</p>`
+              ? `<p class="alt rv" style="--d:2"><span>${esc(s.alt.label)}</span><a href="${esc(s.alt.href)}" target="_blank" rel="noopener">${ico("whatsapp", "ico ico-sm")}${esc(s.alt.number)}</a>${todo(s.alt.todo)}</p>`
               : ""
           }
         </div>
@@ -233,7 +233,7 @@ export function pageV2(p, { esc }) {
     <nav class="top-nav" aria-label="Seções">
       ${p.nav.map(([href, t]) => `<a href="${href}">${esc(t)}</a>`).join("\n      ")}
     </nav>
-    <a class="top-tel" href="${esc(p.contact.href)}" target="_blank" rel="noopener">${ico("chat", "top-ico")}<span>${esc(p.contact.label)}</span></a>
+    <a class="top-tel" href="${esc(p.contact.href)}" target="_blank" rel="noopener">${ico("whatsapp", "top-ico")}<span>${esc(p.contact.label)}</span></a>
   </div>
 </header>
 

@@ -23,7 +23,7 @@ const PAGES = [
     desc: "O Dr. Arthur acompanha homens e mulheres que buscam emagrecimento, tratamento para a menopausa, melhora da libido e mais disposição, com protocolos definidos de acordo com cada caso.",
     favicon: "favicon.png",
     fonts: FONTS,
-    cssVersion: 6,
+    cssVersion: 7,
     waves: true,
     // A copy só prevê formulário no bloco final; o topo fica com texto, botão e foto.
     heroForm: false,

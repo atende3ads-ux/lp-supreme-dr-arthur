@@ -280,7 +280,10 @@ ${sections}
         .join("\n      ")}
     </div>
     ${f.notice ? `<p class="foot-notice"><strong>${esc(f.notice[0])}</strong>${esc(f.notice[1])}</p>` : ""}
-    <p class="foot-credits">${esc(f.credit)}</p>
+    <div class="foot-credits">
+      <span>${esc(f.credit)}</span>
+      <a class="foot-developer" href="https://3ads.com.br/">Desenvolvido por 3ADS</a>
+    </div>
   </div>
 </footer>
 <script src="../assets/main.js?v=1" defer></script>

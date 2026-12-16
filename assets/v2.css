@@ -286,7 +286,7 @@ h3 { font-weight: 600; }
 /* Hero (Figma): fundo com a foto do médico já composta, texto à esquerda, bullets sobre a divisória */
 .hero { background: var(--deep); overflow: visible; }
 .hero::before { display: none; }
-.hero-art { position: absolute; inset: 0; background: url(img/hero-bg.webp) center / cover no-repeat; }
+.hero-art { position: absolute; inset: 0; background: url(img/hero-arthur-dez26.webp) center / cover no-repeat; }
 .hero-grid { grid-template-columns: minmax(0, 1fr); min-height: 706px; padding-block: 72px; margin-bottom: var(--wave-h); }
 .hero.has-wave { padding-bottom: 0.02px; }
 .hero-copy { max-width: 560px; }
@@ -307,7 +307,7 @@ h3 { font-weight: 600; }
 }
 @media (max-width: 1020px) {
   .hero { --art-h: clamp(494px, 62vw, 640px); }
-  .hero-art { inset: 0 0 auto 0; height: var(--art-h); background-size: auto 100%; background-position: calc(50% - var(--art-h) * 0.415) 0; -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent); mask-image: linear-gradient(180deg, #000 72%, transparent); }
+  .hero-art { inset: 0 0 auto 0; height: var(--art-h); background-image: url(img/hero-arthur-dez26-mobile.webp); background-size: cover; background-position: center top; -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent); mask-image: linear-gradient(180deg, #000 72%, transparent); }
   .hero-grid { min-height: 0; padding-block: calc(var(--art-h) - 110px) 136px; }
   /* Sem espaço para a faixa caber no recorte central da onda: ela fica logo acima da divisória */
   .hero-bullets { bottom: calc(var(--wave-h) + 20px); transform: translateX(-50%); }

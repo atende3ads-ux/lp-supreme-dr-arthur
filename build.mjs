@@ -23,7 +23,7 @@ const PAGES = [
     desc: "O Dr. Arthur acompanha homens e mulheres que buscam emagrecimento, tratamento para a menopausa, melhora da libido e mais disposição, com protocolos definidos de acordo com cada caso.",
     favicon: "favicon.png",
     fonts: FONTS,
-    cssVersion: 5,
+    cssVersion: 6,
     waves: true,
     // A copy só prevê formulário no bloco final; o topo fica com texto, botão e foto.
     heroForm: false,
@@ -45,7 +45,7 @@ const PAGES = [
       // O botão do hero fala em WhatsApp: abre a conversa com a mensagem da copy.
       cta: { label: "Agendar consulta pelo WhatsApp", href: WA_LINK, external: true },
       // Fundo da primeira dobra exportado do Figma (foto do Dr. Arthur já composta).
-      bg: { alt: "Dr. Arthur de braços cruzados, com a clínica ao fundo" },
+      bg: { alt: "Dr. Arthur de blazer marrom, com a clínica ao fundo" },
     },
     form: {
       title: "Agende sua consulta",
